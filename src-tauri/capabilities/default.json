@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "主窗口和菜单栏浮窗的权限",
+  "windows": ["main", "tray-popover"],
+  "permissions": ["core:default", "core:window:allow-start-dragging", "core:window:allow-destroy"]
+}

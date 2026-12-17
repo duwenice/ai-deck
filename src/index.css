@@ -1,0 +1,133 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+:root {
+  color-scheme: light;
+  --m-primary: #4f5b92;
+  --m-on-primary: #ffffff;
+  --m-primary-container: #dee1ff;
+  --m-on-primary-container: #37437a;
+  --m-secondary-container: #e1e2f3;
+  --m-on-secondary-container: #434659;
+  --m-surface: #faf8ff;
+  --m-surface-low: #f4f2fa;
+  --m-surface-mid: #eeedf5;
+  --m-surface-high: #e8e7ef;
+  --m-on-surface: #1a1b21;
+  --m-on-surface-variant: #5b5d69;
+  --m-outline: #c9c8d3;
+  --m-error: #ba1a1a;
+  --m-error-container: #ffdad6;
+  --m-warn: #8a5300;
+  --m-warn-container: #ffe4c2;
+  --m-ok: #1c6b3c;
+  --m-ok-container: #cdf1d6;
+  --m-heat: #5a5fd8;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --m-primary: #b8c3ff;
+  --m-on-primary: #202c61;
+  --m-primary-container: #374379;
+  --m-on-primary-container: #dee1ff;
+  --m-secondary-container: #424659;
+  --m-on-secondary-container: #dfe1f9;
+  --m-surface: #121318;
+  --m-surface-low: #1a1b21;
+  --m-surface-mid: #1f2026;
+  --m-surface-high: #2a2a31;
+  --m-on-surface: #e3e1e9;
+  --m-on-surface-variant: #b0b0bd;
+  --m-outline: #44464f;
+  --m-error: #ffb4ab;
+  --m-error-container: #5c1a17;
+  --m-warn: #ffc27a;
+  --m-warn-container: #4d3208;
+  --m-ok: #93d8a6;
+  --m-ok-container: #173f26;
+  --m-heat: #9aa5ff;
+}
+
+@theme inline {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+  --color-primary: var(--m-primary);
+  --color-on-primary: var(--m-on-primary);
+  --color-primary-container: var(--m-primary-container);
+  --color-on-primary-container: var(--m-on-primary-container);
+  --color-secondary-container: var(--m-secondary-container);
+  --color-on-secondary-container: var(--m-on-secondary-container);
+  --color-surface: var(--m-surface);
+  --color-surface-low: var(--m-surface-low);
+  --color-surface-mid: var(--m-surface-mid);
+  --color-surface-high: var(--m-surface-high);
+  --color-on-surface: var(--m-on-surface);
+  --color-muted: var(--m-on-surface-variant);
+  --color-outline: var(--m-outline);
+  --color-error: var(--m-error);
+  --color-error-container: var(--m-error-container);
+  --color-warn: var(--m-warn);
+  --color-warn-container: var(--m-warn-container);
+  --color-ok: var(--m-ok);
+  --color-ok-container: var(--m-ok-container);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--m-surface);
+  color: var(--m-on-surface);
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  cursor: default;
+  user-select: none;
+}
+
+/* 菜单栏浮窗：窗口本身透明，圆角和底色由卡片决定 */
+[data-view='tray'] body {
+  background: transparent;
+  overflow: hidden;
+}
+
+.selectable,
+input,
+textarea {
+  user-select: text;
+  cursor: text;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--m-primary);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--m-outline);
+  border-radius: 8px;
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 0.36);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

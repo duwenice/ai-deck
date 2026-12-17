@@ -1,0 +1,594 @@
+{
+ "checked_at": "2026-12-17",
+ "unit": "USD / 1M tokens",
+ "models": [
+  {
+   "id": "claude-fable-5-2",
+   "vendor": "Claude",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.2,
+   "cache_write_short": 10.0,
+   "cache_write_long": 16,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-mythos-5-2",
+   "vendor": "Claude",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.2,
+   "cache_write_short": 10.0,
+   "cache_write_long": 16,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-fable-5-1",
+   "vendor": "Claude",
+   "input": 10,
+   "output": 50,
+   "cache_read": 0.25,
+   "cache_write_short": 12.5,
+   "cache_write_long": 20,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-mythos-5-1",
+   "vendor": "Claude",
+   "input": 10,
+   "output": 50,
+   "cache_read": 0.25,
+   "cache_write_short": 12.5,
+   "cache_write_long": 20,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-fable-5",
+   "vendor": "Claude",
+   "input": 10,
+   "output": 50,
+   "cache_read": 1,
+   "cache_write_short": 12.5,
+   "cache_write_long": 20,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-mythos-5",
+   "vendor": "Claude",
+   "input": 10,
+   "output": 50,
+   "cache_read": 1,
+   "cache_write_short": 12.5,
+   "cache_write_long": 20,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-opus-5-5",
+   "vendor": "Claude",
+   "input": 4,
+   "output": 20,
+   "cache_read": 0.2,
+   "cache_write_short": 5.0,
+   "cache_write_long": 8,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-opus-5",
+   "vendor": "Claude",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write_short": 6.25,
+   "cache_write_long": 10,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-opus-4-8",
+   "vendor": "Claude",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write_short": 6.25,
+   "cache_write_long": 10,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-opus-4-7",
+   "vendor": "Claude",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write_short": 6.25,
+   "cache_write_long": 10,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-opus-4-6",
+   "vendor": "Claude",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write_short": 6.25,
+   "cache_write_long": 10,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-opus-4-5",
+   "vendor": "Claude",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write_short": 6.25,
+   "cache_write_long": 10,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-opus-4-1",
+   "vendor": "Claude",
+   "input": 15,
+   "output": 75,
+   "cache_read": 1.5,
+   "cache_write_short": 18.75,
+   "cache_write_long": 30,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-opus-4",
+   "vendor": "Claude",
+   "input": 15,
+   "output": 75,
+   "cache_read": 1.5,
+   "cache_write_short": 18.75,
+   "cache_write_long": 30,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-sonnet-5-5",
+   "vendor": "Claude",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.1,
+   "cache_write_short": 2.5,
+   "cache_write_long": 4,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-sonnet-5",
+   "vendor": "Claude",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.2,
+   "cache_write_short": 2.5,
+   "cache_write_long": 4,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-sonnet-4-6",
+   "vendor": "Claude",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write_short": 3.75,
+   "cache_write_long": 6,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-sonnet-4-5",
+   "vendor": "Claude",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write_short": 3.75,
+   "cache_write_long": 6,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-sonnet-4",
+   "vendor": "Claude",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write_short": 3.75,
+   "cache_write_long": 6,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "claude-haiku-5-5",
+   "vendor": "Claude",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write_short": 0.125,
+   "cache_write_long": 0.2,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "long": {
+    "over": 100000,
+    "input": 0.5,
+    "output": 2.5,
+    "cache_read": 0.05,
+    "cache_write_short": 0.625,
+    "cache_write_long": 1
+   }
+  },
+  {
+   "id": "claude-haiku-4-5",
+   "vendor": "Claude",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.1,
+   "cache_write_short": 1.25,
+   "cache_write_long": 2,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "id": "gpt-6.3-astra",
+   "vendor": "OpenAI",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write_short": 10.0,
+   "cache_write_long": 20.0,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 16,
+    "output": 60,
+    "cache_read": 0.8,
+    "cache_write_short": 20.0,
+    "cache_write_long": 40.0
+   }
+  },
+  {
+   "id": "gpt-6.3-astra",
+   "vendor": "OpenAI",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write_short": 10.0,
+   "cache_write_long": 20.0,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 16,
+    "output": 60,
+    "cache_read": 0.8,
+    "cache_write_short": 20.0,
+    "cache_write_long": 40.0
+   }
+  },
+  {
+   "id": "gpt-6.2-astra",
+   "vendor": "OpenAI",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write_short": 10.0,
+   "cache_write_long": 20.0,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 16,
+    "output": 60,
+    "cache_read": 0.8,
+    "cache_write_short": 20.0,
+    "cache_write_long": 40.0
+   }
+  },
+  {
+   "id": "gpt-6-astra",
+   "vendor": "OpenAI",
+   "input": 10,
+   "output": 50,
+   "cache_read": 1,
+   "cache_write_short": 12.5,
+   "cache_write_long": 25.0,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 20,
+    "output": 75,
+    "cache_read": 2,
+    "cache_write_short": 25.0,
+    "cache_write_long": 50.0
+   }
+  },
+  {
+   "id": "gpt-6.2-sol",
+   "vendor": "OpenAI",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.1,
+   "cache_write_short": 2.5,
+   "cache_write_long": 5.0,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 4,
+    "output": 15,
+    "cache_read": 0.2,
+    "cache_write_short": 5.0,
+    "cache_write_long": 10.0
+   }
+  },
+  {
+   "id": "gpt-6.1-sol",
+   "vendor": "OpenAI",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.1,
+   "cache_write_short": 2.5,
+   "cache_write_long": 5.0,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 4,
+    "output": 15,
+    "cache_read": 0.2,
+    "cache_write_short": 5.0,
+    "cache_write_long": 10.0
+   }
+  },
+  {
+   "id": "gpt-6-sol",
+   "vendor": "OpenAI",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.2,
+   "cache_write_short": 2.5,
+   "cache_write_long": 5.0,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 4,
+    "output": 15,
+    "cache_read": 0.4,
+    "cache_write_short": 5.0,
+    "cache_write_long": 10.0
+   }
+  },
+  {
+   "id": "gpt-6.1-terra",
+   "vendor": "OpenAI",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.05,
+   "cache_write_short": 1.25,
+   "cache_write_long": 2.5,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 2,
+    "output": 7.5,
+    "cache_read": 0.1,
+    "cache_write_short": 2.5,
+    "cache_write_long": 5.0
+   }
+  },
+  {
+   "id": "gpt-6-luna",
+   "vendor": "OpenAI",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write_short": 0.125,
+   "cache_write_long": 0.25,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 0.2,
+    "output": 0.75,
+    "cache_read": 0.02,
+    "cache_write_short": 0.25,
+    "cache_write_long": 0.5
+   }
+  },
+  {
+   "id": "gpt-5.6-sol",
+   "vendor": "OpenAI",
+   "input": 5,
+   "output": 30,
+   "cache_read": 0.5,
+   "cache_write_short": 6.25,
+   "cache_write_long": 12.5,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 10,
+    "output": 45,
+    "cache_read": 1,
+    "cache_write_short": 12.5,
+    "cache_write_long": 25.0
+   }
+  },
+  {
+   "id": "gpt-5.6-terra",
+   "vendor": "OpenAI",
+   "input": 2,
+   "output": 12,
+   "cache_read": 0.2,
+   "cache_write_short": 2.5,
+   "cache_write_long": 5.0,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 4,
+    "output": 18,
+    "cache_read": 0.4,
+    "cache_write_short": 5.0,
+    "cache_write_long": 10.0
+   }
+  },
+  {
+   "id": "gpt-5.6-luna",
+   "vendor": "OpenAI",
+   "input": 0.2,
+   "output": 1.2,
+   "cache_read": 0.02,
+   "cache_write_short": 0.25,
+   "cache_write_long": 0.5,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 0.4,
+    "output": 1.8,
+    "cache_read": 0.04,
+    "cache_write_short": 0.5,
+    "cache_write_long": 1.0
+   }
+  },
+  {
+   "id": "gpt-5.5",
+   "vendor": "OpenAI",
+   "input": 5,
+   "output": 30,
+   "cache_read": 0.5,
+   "cache_write_short": 5,
+   "cache_write_long": 5,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 10,
+    "output": 45,
+    "cache_read": 1,
+    "cache_write_short": 10,
+    "cache_write_long": 10
+   }
+  },
+  {
+   "id": "gpt-5.4",
+   "vendor": "OpenAI",
+   "input": 2.5,
+   "output": 15,
+   "cache_read": 0.25,
+   "cache_write_short": 2.5,
+   "cache_write_long": 2.5,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "long": {
+    "over": 272000,
+    "input": 5,
+    "output": 22.5,
+    "cache_read": 0.5,
+    "cache_write_short": 5,
+    "cache_write_long": 5
+   }
+  },
+  {
+   "id": "gpt-5.4-mini",
+   "vendor": "OpenAI",
+   "input": 0.75,
+   "output": 4.5,
+   "cache_read": 0.075,
+   "cache_write_short": 0.75,
+   "cache_write_long": 0.75,
+   "source": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+   "id": "gpt-5.4-nano",
+   "vendor": "OpenAI",
+   "input": 0.2,
+   "output": 1.25,
+   "cache_read": 0.02,
+   "cache_write_short": 0.2,
+   "cache_write_long": 0.2,
+   "source": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+   "id": "gpt-5.3-codex",
+   "vendor": "OpenAI",
+   "input": 1.75,
+   "output": 14,
+   "cache_read": 0.175,
+   "cache_write_short": 1.75,
+   "cache_write_long": 1.75,
+   "source": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+   "id": "gemini-4-carbon",
+   "vendor": "Gemini",
+   "input": 4,
+   "output": 20,
+   "cache_read": 0.2,
+   "cache_write_short": 4,
+   "cache_write_long": 4,
+   "source": "https://ai.google.dev/gemini-api/docs/pricing",
+   "aliases": [
+    "gemini-pro-orchestrator",
+    "gemini-pro-orchestrator-carbon"
+   ]
+  },
+  {
+   "id": "gemini-4-neon",
+   "vendor": "Gemini",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.15,
+   "cache_write_short": 3,
+   "cache_write_long": 3,
+   "source": "https://ai.google.dev/gemini-api/docs/pricing",
+   "aliases": [
+    "gemini-pro-orchestrator-neon"
+   ]
+  },
+  {
+   "id": "gemini-4-hydrogen",
+   "vendor": "Gemini",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075,
+   "cache_write_short": 1.5,
+   "cache_write_long": 1.5,
+   "source": "https://ai.google.dev/gemini-api/docs/pricing",
+   "aliases": [
+    "gemini-flash-worker-agy"
+   ]
+  },
+  {
+   "id": "gemini-4-argon",
+   "vendor": "Gemini",
+   "input": 4,
+   "output": 20,
+   "cache_read": 0.2,
+   "cache_write_short": 4,
+   "cache_write_long": 4,
+   "source": "https://ai.google.dev/gemini-api/docs/pricing",
+   "aliases": [
+    "gemini-pro-orchestrator-argon",
+    "gemini-pro-orchestrator-g1-pro"
+   ],
+   "note": "按 2026-12-01 后的标价，此前促销价更低"
+  },
+  {
+   "id": "gemini-3.8-flash",
+   "vendor": "Gemini",
+   "input": 0.75,
+   "output": 3.75,
+   "cache_read": 0.075,
+   "cache_write_short": 0.75,
+   "cache_write_long": 0.75,
+   "source": "https://ai.google.dev/gemini-api/docs/pricing",
+   "note": "2026 年内促销价，2027-01-01 起翻倍"
+  },
+  {
+   "id": "deepseek-v4-flash",
+   "vendor": "DeepSeek",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.003,
+   "cache_write_short": 0.15,
+   "cache_write_long": 0.15,
+   "source": "https://api-docs.deepseek.com/quick_start/pricing",
+   "note": "按非高峰价，高峰时段为两倍"
+  },
+  {
+   "id": "glm-5.3-flash",
+   "vendor": "Z.ai",
+   "input": 0.15,
+   "output": 0.5,
+   "cache_read": 0.03,
+   "cache_write_short": 0.15,
+   "cache_write_long": 0.15,
+   "source": "https://www.eesel.ai/blog/glm-5-3-flash-pricing",
+   "note": "来自第三方整理，未核到官方页"
+  }
+ ]
+}
